@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modifiercheck"
+version = "1.0.0"
+description = "Catch modifier mistakes on a claim file before the payer does: 25 without a procedure, 59 with an X modifier, repeats with 51, and the rest. Codifyre AI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Yogesh Ramasubbu"}]
+keywords = ["revenue-cycle-management", "modifiers", "claims", "healthcare", "coding"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+modifiercheck = "modifiercheck.cli:main"
+
+[tool.setuptools]
+packages = ["modifiercheck"]
